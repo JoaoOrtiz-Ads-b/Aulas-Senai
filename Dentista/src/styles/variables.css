@@ -1,0 +1,44 @@
+:root {
+  /* Colors - Premium Wellness Identity */
+  --color-bg: #FDFCF8;
+  --color-surface: #FFFFFF;
+  --color-primary: #0D3B4C; /* Deep Slate Navy */
+  --color-primary-light: #1A5469;
+  --color-accent: #6B8E78; /* Sage Green */
+  --color-accent-hover: #587964;
+  --color-text-main: #1A2B3C;
+  --color-text-muted: #5A6D7C;
+  --color-border: #E8E3DA;
+
+  /* Alternative Accent: Terracotta */
+  --color-terracotta: #D97A62;
+
+  /* Typography */
+  --font-display: 'Outfit', system-ui, sans-serif;
+  --font-body: 'Satoshi', 'Inter', system-ui, sans-serif;
+  
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-8: 4rem;
+  --space-10: 6rem;
+  --space-16: 10rem;
+  
+  /* Shapes */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(13, 59, 76, 0.03);
+  --shadow-md: 0 8px 30px rgba(13, 59, 76, 0.05);
+  
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}

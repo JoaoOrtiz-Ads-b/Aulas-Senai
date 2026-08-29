@@ -1,0 +1,58 @@
+Vou anexar um template/layout do figma 	que quero usar como referência para a criação do meu projeto.
+
+Quero que analise cuidadosamente o material anexado e reproduza a estrutura, hierarquia visual, organização das informações e experiência de navegação que tornam esse template eficiente.
+
+Importante: O material anexado deve servir apenas como referência. Não copie literalmente o design, elementos gráficos gráficos, imagens, textos, ilustrações, ícones ou identidade visual. Você deve criar uma solução original inspirada na estrutura e nos princípios do material de referência.
+
+Identidade visual:
+Quero que você tenha liberdade para definir a identidade visual do projeto com base no conteúdo, objetivo, etc.
+
+Escolha:
+-Paleta de cores
+-Tipografia
+-Estilos de botões e componentes
+-Bordas, sombras...
+-Estilo de ícones
+
+
+Construção:
+A partir da análise do material anexado, construa o layout do projeto, mantendo a qualidade estrutural da referência, mas adaptando tudo para uma identidade visual própria
+
+Priorize:
+-Hierarquia visual
+-Excelente experiência do usuário
+-Consistência em todas as seções e componentes
+-Responsividade
+-Boa legibilidade
+-Espaçamento e alinhamento padrão
+-Componentes reutilizáveis
+-Aparência profissional
+
+Antes de finalizar, revise o resultado como um designer sênior de UI/UX, procurando inconsistências, problemas de hierarquia, espaçamento, contraste, usabilidade e responsividade
+
+O resultado final deve parecer um produto original e não uma cópia do template de referência
+
+Stacks:
+
+-ReactJS como framework/biblioteca principal
+-JavaScript
+-Vite (usandonpm create vite@latest)
+-CSS produto
+
+
+CSS:
+-Variáveis
+-Flexbox
+-Estados: Hover, focus, active e disable
+
+
+Qualidade do código:
+Não quero que o resultado "pareça" com o layout de referência. A implementação deve ter qualidade suficiente para servir como base de um projeto real.
+
+Evite:
+-Códigos desnecessários complexos
+-Componentes gigantes
+-Repetição de código
+-Gambiarras de CSS
+
+Sempre que possível, pense na implementação como um Design System, criando componentes e padrões que possam ser reutilizados em todo o projeto
